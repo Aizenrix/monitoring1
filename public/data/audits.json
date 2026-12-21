@@ -1,16 +1,16 @@
 {
-  "time": "2026-12-14T21:55:37.877Z",
+  "time": "2026-12-21T12:32:47.312Z",
   "scores": {
     "google-styleguide": {
       "performance": 98,
       "accessibility": 93
     },
     "w3c-aria": {
-      "performance": 85,
+      "performance": 93,
       "accessibility": 92
     },
     "rust-rfcs": {
-      "performance": 99,
+      "performance": 97,
       "accessibility": 84
     },
     "prometheus-python": {
@@ -18,7 +18,7 @@
       "accessibility": 95
     },
     "webassembly": {
-      "performance": 99,
+      "performance": 100,
       "accessibility": 92
     }
   }

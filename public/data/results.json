@@ -1,6 +1,51 @@
 {
   "history": [
     {
+      "time": "2026-12-29T03:19:56.152Z",
+      "checks": [
+        {
+          "id": "google-styleguide",
+          "ok": true,
+          "status": 200,
+          "ms": 179,
+          "error": "",
+          "title": "Google Style Guides | Style guides for Google-originated open-source projects"
+        },
+        {
+          "id": "w3c-aria",
+          "ok": true,
+          "status": 200,
+          "ms": 152,
+          "error": "",
+          "title": "Accessible Rich Internet Applications (WAI-ARIA) 1.3"
+        },
+        {
+          "id": "rust-rfcs",
+          "ok": true,
+          "status": 200,
+          "ms": 169,
+          "error": "",
+          "title": "Introduction - The Rust RFC Book"
+        },
+        {
+          "id": "prometheus-python",
+          "ok": true,
+          "status": 200,
+          "ms": 198,
+          "error": "",
+          "title": "client_python"
+        },
+        {
+          "id": "webassembly",
+          "ok": true,
+          "status": 200,
+          "ms": 179,
+          "error": "",
+          "title": "WebAssembly Specification — WebAssembly 3.0 (2026-12-11)"
+        }
+      ]
+    },
+    {
       "time": "2026-12-28T00:26:43.398Z",
       "checks": [
         {
@@ -1300,51 +1345,6 @@
           "ok": true,
           "status": 200,
           "ms": 240,
-          "error": "",
-          "title": "WebAssembly Specification — WebAssembly 3.0 (2026-11-25)"
-        }
-      ]
-    },
-    {
-      "time": "2026-11-29T01:45:49.080Z",
-      "checks": [
-        {
-          "id": "google-styleguide",
-          "ok": true,
-          "status": 200,
-          "ms": 325,
-          "error": "",
-          "title": "Google Style Guides | Style guides for Google-originated open-source projects"
-        },
-        {
-          "id": "w3c-aria",
-          "ok": true,
-          "status": 200,
-          "ms": 677,
-          "error": "",
-          "title": "Accessible Rich Internet Applications (WAI-ARIA) 1.3"
-        },
-        {
-          "id": "rust-rfcs",
-          "ok": true,
-          "status": 200,
-          "ms": 299,
-          "error": "",
-          "title": "Introduction - The Rust RFC Book"
-        },
-        {
-          "id": "prometheus-python",
-          "ok": true,
-          "status": 200,
-          "ms": 299,
-          "error": "",
-          "title": "client_python"
-        },
-        {
-          "id": "webassembly",
-          "ok": true,
-          "status": 200,
-          "ms": 158,
           "error": "",
           "title": "WebAssembly Specification — WebAssembly 3.0 (2026-11-25)"
         }
